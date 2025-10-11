@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="shortcut icon" href="img/KhaozRP-Imagotipobg.png">
+    <title>KhaozRP | Tienda</title>
+</head>
+<style>
+    :root {
+        --bgImage: url('img/fondo.png');
+    }
+
+    body {
+        margin: 0;
+        background-image: var(--bgImage);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+        color: white;
+    }
+
+    .linea-fondo {
+        width: 100%;
+        height: 5px;
+        background-color: #00ff8800;
+        box-shadow: 0 0 10px #00ff8800;
+    }
+</style>
+    <header class="headershop">
+        <img src="img/KhaozRP-Imagotipo.png" alt="" class="bouncing-image" />
+
+        
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li>
+                    <a href="#">Normativa <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="submenu">
+                        <a class="aT" href="https://docs.google.com/document/d/1STLNSc0lgZHqN0eGh_3X7JiFAdhD438-miZhlmqBKAA/edit?usp=sharing" target="_blank" rel="noopener noreferrer">GENERALES</a>
+                        <a class="aT" href="https://docs.google.com/document/d/1_KsHTPQTt2Gj6Lsccb9TKws0Wm7Dn7SshRGdSyu10f0/edit?usp=sharing" target="_blank" rel="noopener noreferrer">STAFF</a>
+                        <a class="aT" href="https://docs.google.com/document/d/1xKc5-Ymm1cmFeL2N1y9L9jCARRVuXN4AXHfVP41SWkc/edit?usp=sharing" target="_blank" rel="noopener noreferrer">DONADORES</a>
+                        <a class="aT" href="https://docs.google.com/document/d/1PnA-NTJ73mtAYT6Taid85GqQ1m8jKG6z23T2LY_bsew/edit?usp=sharing" target="_blank" rel="noopener noreferrer">POLICIA</a>
+                        <a class="aT" href="https://docs.google.com/document/d/1oZge7LWkKecAG2_0eLR4_yo2IJqAF3Lm1VPatzLgzLQ/edit?usp=sharing" target="_blank" rel="noopener noreferrer">SAME</a>
+                        <a class="aT" href="https://docs.google.com/document/d/1D-sS2yYyu0QSFeSGs0Ui1fQWkqVJn1gSPVNECsMQAIY/edit?usp=sharing" target="_blank" rel="noopener noreferrer">MECANICO</a>
+                        <a class="aT" href="https://docs.google.com/document/d/1aVeBZe4x1lHqBzHk0SWHUda74ZzgGJn6gE8Iul87jZ4/edit?usp=sharing" target="_blank" rel="noopener noreferrer">MAFIAS</a>
+                    </div>
+                </li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+        <div class="Jugar-ahora">
+            <a href="https://cfx.re/join/rzaq7p" target="_blank">
+                <button>JUGAR AHORA</button>
+            </a>    
+        </div>
+    </header>
+
+
+    <main>
+        <section class="shop-banner">
+            <div class="fc">
+                <div class="fsc">
+                    <div class="fsc-items">
+                        <h3>Tienda Oficial</h3>
+                    </div>
+                    <!-- <div class="fsc-items">
+                        <img src="img/KhaozRP-Imagotipo.png" alt="">
+                    </div> -->
+                    <div class="fsc-items-subtitle">
+                        <h3>Adquiere beneficios exclusivos que te permitirán disfrutar más del juego, acceder a contenido especial y vivir al máximo tu aventura en el servidor.</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fc-shop">
+                <div class="fc-shopdiv">
+                    <button class="shopitemimg" onclick="mostrarSeccion('Vips')">
+                        <div class="itemcategory">
+                            <h2 class="Titulos">VIPS</h2>
+                            <i class="fa-solid fa-crown"></i>
+                        </div>
+                    </button>
+                    <button class="shopitemimg" onclick="mostrarSeccion('Mafias')">
+                        <div class="itemcategory">
+                            <h2 class="Titulos">MAFIAS</h2>
+                            <i class="fa-solid fa-people-roof"></i>
+                        </div>
+                    </button>
+                    <button class="shopitemimg" onclick="mostrarSeccion('Vehiculos')">
+                        <div class="itemcategory">
+                            <h2 class="Titulos">VEHÍCULOS</h2>
+                            <i class="fa-solid fa-car"></i>
+                        </div>
+                    </button>
+                    <button class="shopitemimg" onclick="mostrarSeccion('Coins')">
+                        <div class="itemcategory">
+                            <h2 class="Titulos">COINS</h2>
+                            <i class="fa-solid fa-coins"></i>
+                        </div>
+                    </button>
+                    <button class="shopitemimg" onclick="mostrarSeccion('Extras')">
+                        <div class="itemcategory">
+                            <h2 class="Titulos">EXTRAS</h2>
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <div id="Vips" class="seccion">
+                <div class="vipgrid">
+                    <div class="vipcardimg">
+                        <div class="vipcardtext">
+                            <h1>VIP</h1>
+                            <h2>Bronce</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">150 UYU / 5 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                            
+                            <button class="info" onclick="abrirPopup('VipsPopup')">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <h3>Ver más...</h3>
+                            </button>
+                        </div>
+                    </div>
+
+
+
+                    <div class="vipcardimg">
+                        <div class="vipcardtext">
+                            <h1>VIP</h1>
+                            <h2>Plata</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">250 UYU / 8 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                            
+                            <button class="info" onclick="abrirPopup('VipsPopup')">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <h3>Ver más...</h3>
+                            </button>
+                        </div>
+                    </div>
+
+
+
+                    <div class="vipcardimg">
+                        <div class="vipcardtext">
+                            <h1>VIP</h1>
+                            <h2>Gold</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">500 UYU / 15 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                            
+                            <button class="info" onclick="abrirPopup('VipsPopup')">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <h3>Ver más...</h3>
+                            </button>
+                        </div>
+                    </div>
+
+
+
+                    <div class="vipcardimg">
+                        <div class="vipcardtext">
+                            <h1>VIP</h1>
+                            <h2>Deluxe</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">750 UYU / 22 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                            
+                            <button class="info" onclick="abrirPopup('VipsPopup')">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <h3>Ver más...</h3>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="Vehiculos" class="seccion">
+                <div class="vehiculosgrid">
+                    <div class="autocard1img">
+                        <div class="autocard1text">
+                            <h1>VEHÍCULO</h1>
+                            <h2>MES</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2"> 180 UYU / 5 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                            <button class="info" onclick="abrirPopup('Mes')">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <h3>Ver más...</h3>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="autocard2img">
+                        <div class="autocard2text">
+                            <h1>VEHÍCULO</h1>
+                            <h2>EXCLUSIVO</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2"> 800 UYU / 15 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                            <button class="info" onclick="abrirPopup('Exclusivos')">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <h3>Ver más...</h3>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="autocard3img">
+                        <div class="autocard3text">
+                            <h1>VEHÍCULO</h1>
+                            <h2>ADD-ON</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">600 UYU / 15 USD</h3>
+                        </div>
+                        <div class="buy">     
+                            <a href="buy.html">
+                                <button class="compra">
+                                    <h3>Comprar</h3>
+                                </button>
+                            </a>
+                            <button class="info" onclick="abrirPopup('Add-ons')">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <h3>Ver más...</h3>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="Mafias" class="seccion">
+                <div class="mafiaflex">
+                    <div class="mafiasgrid">
+                        <div class="mafiacardimg">
+                            <div class="mafiacardtext">
+                                <h1>MAFIA</h1>
+                                <h2>Nivel 1</h2>
+                            </div>
+                            <div class="product-price">
+                                <h3 ID="PRICE1">$</h3>
+                                <h3 ID="PRICE2">150 UYU / 4 USD</h3>
+                            </div>
+                            <div class="buy">
+                                <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                                </a>
+                            
+                                <button class="info" onclick="abrirPopup('MafiasPopup')">
+                                    <i class="fa-solid fa-circle-info"></i>
+                                    <h3>Ver más...</h3>
+                                </button>
+                            </div>
+                        </div>
+
+
+                        <div class="mafiacardimg">
+                            <div class="mafiacardtext">
+                                <h1>MAFIA</h1>
+                                <h2>Nivel 2</h2>
+                            </div>
+                            <div class="product-price">
+                                <h3 ID="PRICE1">$</h3>
+                                <h3 ID="PRICE2">350 UYU / 7 USD</h3>
+                            </div>
+                            <div class="buy">
+                                <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                                </a>
+                            
+                                <button class="info" onclick="abrirPopup('MafiasPopup')">
+                                    <i class="fa-solid fa-circle-info"></i>
+                                    <h3>Ver más...</h3>
+                                </button>
+                            </div>
+                        </div>
+
+
+
+                        <div class="mafiacardimg">
+                            <div class="mafiacardtext">
+                                <h1>MAFIA</h1>
+                                <h2>Nivel 3</h2>
+                            </div>
+                            <div class="product-price">
+                                <h3 ID="PRICE1">$</h3>
+                                <h3 ID="PRICE2">500 UYU / 12 USD</h3>
+                            </div>
+                            <div class="buy">
+                                <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                                </a>
+                            
+                                <button class="info" onclick="abrirPopup('MafiasPopup')">
+                                    <i class="fa-solid fa-circle-info"></i>
+                                    <h3>Ver más...</h3>
+                                </button>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+            <div id="Coins" class="seccion">
+                <div class="coinsgrid">
+                    <div class="coinscard1img">
+                        <div class="coinscard1text">
+                            <h1 class="TTL" id="FWN">PACK DE COINS</h1>
+                            <h2 id="YLW">2500 <i class="fa-solid fa-star"></i></h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">100 UYU / 3 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                        </div>
+                    </div>
+
+
+
+                    <div class="coinscard2img">
+                        <div class="coinscard2text">
+                            <h1 class="TTL" id="FWN">PACK DE COINS</h1>
+                            <h2 id="YLW">3.500 <i class="fa-solid fa-star"></i></h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">200 UYU / 4 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                        </div>
+                    </div>
+
+
+
+                    <div class="coinscard3img">
+                        <div class="coinscard3text">
+                            <h1 class="TTL" id="FWN">PACK DE COINS</h1>
+                            <h2 id="YLW">4.500 <i class="fa-solid fa-star"></i></h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">300 UYU / 6 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+
+        
+
+            <div id="Extras" class="seccion">
+                <div class="extrasgrid">
+
+                    <div class="extrascardimg">
+                        <div class="extrascardtext">
+                            <h1>EXTRAS</h1>
+                            <h2>Punto revive</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">600 UYU / 14 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                        </div>
+                    </div>
+
+               <!--     <div class="extrascardimg">
+                        <div class="extrascardtext">
+                            <h1>EXTRAS</h1>
+                            <h2>Punto lavado</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">9,500 UYU / 8 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                        </div>
+                    </div>-->
+
+
+                    <div class="extrascardimg">
+                        <div class="extrascardtext">
+                            <h1>EXTRAS</h1>
+                            <h2>Mapeo de Casa</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">1,500 UYU / 30 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                        </div>
+                    </div>
+
+
+                    <div class="extrascardimg">
+                        <div class="extrascardtext">
+                            <h1>EXTRAS</h1>
+                            <h2>Ropa personalizada</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">1000 UYU / 20 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                        </div>
+                    </div>
+
+
+
+                    <div class="extrascardimg">
+                        <div class="extrascardtext">
+                            <h1>EXTRAS</h1>
+                            <h2>Propiedades</h2>
+                        </div>
+                        <div class="product-price">
+                            <h3 ID="PRICE1">$</h3>
+                            <h3 ID="PRICE2">300 UYU / 5 USD</h3>
+                        </div>
+                        <div class="buy">
+                            <a href="buy.html">
+                           <button class="compra">
+                           <i class="fa-solid fa-credit-card" style="margin-right: 8px;"></i>
+                           <h3 style="display: inline; margin: 0;">Comprar</h3>
+                               </button>
+                            </a>
+                        </div>
+                    </div>
+
+
+
+                    
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <div class="shop-footer">
+                <h1>© 2025 Khaoz Gaming Developers Team</h1>
+                <div class="shop-footer-social">
+                    <a href="https://discord.gg/VnRyWFUmfD" target="_blank">
+                        <i class="fa-brands fa-discord"></i>
+                    </a>
+                </div>
+            </div>
+
+
+
+        <div id="overlay" onclick="cerrarPopups()"></div>
+
+
+        <div id="VipsPopup" class="popup">
+            <span class="close" onclick="cerrarPopups()">x</span>
+            <div class="box">
+                <div style="
+                    width: 100%; 
+                    display: grid; 
+                    grid-template-columns: 1fr 1fr 1fr 1fr 1fr; 
+                    gap: 10px 20px; 
+                    padding: 10px;
+                    ">
+
+                    <div style="font-weight: bold; padding: 8px 0;">Característica</div>
+                    <div style="font-weight: bold; padding: 8px 0;">Bronce</div>
+                    <div style="font-weight: bold; padding: 8px 0;">Plata</div>
+                    <div style="font-weight: bold; padding: 8px 0;">Gold</div>
+                    <div style="font-weight: bold; padding: 8px 0;">Deluxe</div>
+
+                    <div style="padding: 8px 0;">KITS</div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-xmark red"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-xmark red"></i></div>
+                    <div style="padding: 8px 0;">kitpvp #1 (1 usos)</div>
+                    <div style="padding: 8px 0;">kitpvp #2 (5 usos)</div>
+
+                    <div style="padding: 8px 0;">Mayor espacio en inventario</div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+
+                    <div style="padding: 8px 0;">Recarga de balas más rápida</div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+
+                    <div style="padding: 8px 0;">Vehículo a elección</div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-xmark red"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-xmark red"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+
+                    <div style="padding: 8px 0;">Prioridad</div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-xmark red"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+
+                    <div style="padding: 8px 0;">Rango en Discord</div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+
+                    <div style="padding: 8px 0;">Cambiar nro. telefónico</div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+
+                    <div style="padding: 8px 0;">Coins</div>
+                    <div style="padding: 8px 0;">3000</div>
+                    <div style="padding: 8px 0;">4000</div>
+                    <div style="padding: 8px 0;">6000</div>
+                    <div style="padding: 8px 0;">8000</div>
+
+                    <div style="padding: 8px 0;">Dinero</div>
+                    <div style="padding: 8px 0;">$50.000 (Cada 60min)</div>
+                    <div style="padding: 8px 0;">$80.000 (Cada 30min)</div>
+                    <div style="padding: 8px 0;">$100.000 (Cada 15min)</div>
+                    <div style="padding: 8px 0;">$120.000 (Cada 15min)</div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div id="MafiasPopup" class="popup">
+            <span class="close" onclick="cerrarPopups()">x</span>
+            <div class="box">
+                <div style="
+                    width: 100%; 
+                    display: grid; 
+                    grid-template-columns: 1fr 1fr 1fr 1fr; 
+                    gap: 10px 20px; 
+                    padding: 10px;
+                    ">
+
+                    <div style="font-weight: bold; padding: 8px 0;">Característica</div>
+                    <div style="font-weight: bold; padding: 8px 0;">Mafia Nivel 1</div>
+                    <div style="font-weight: bold; padding: 8px 0;">Mafia Nivel 2</div>
+                    <div style="font-weight: bold; padding: 8px 0;">Mafia Nivel 3</div>
+
+                    <div style="padding: 8px 0;">Miembros</div>
+                    <div style="padding: 8px 0;">10</div>
+                    <div style="padding: 8px 0;">15</div>
+                    <div style="padding: 8px 0;">20</div>
+
+                    <div style="padding: 8px 0;">Armas</div>
+                    <div style="padding: 8px 0;">Pack Básico</div>
+                    <div style="padding: 8px 0;">Pack Platinum</div>
+                    <div style="padding: 8px 0;">Pack Plus</div>
+
+                    <div style="padding: 8px 0;">Sede</div>
+                    <div style="padding: 8px 0;">Aleatoria</div>
+                    <div style="padding: 8px 0;">Aleatoria</div>
+                    <div style="padding: 8px 0;">Ciudad principal (LS)</div>
+
+                    <div style="padding: 8px 0;">Vehículos</div>
+                    <div style="padding: 8px 0;">Sultan + Sanchez</div>
+                    <div style="padding: 8px 0;">Sultan + Sanchez</div>
+                    <div style="padding: 8px 0;">Sultan + Sanchez</div>
+
+                    <div style="padding: 8px 0;">Menú Mafia</div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                    <div style="padding: 8px 0;"><i class="fa-solid fa-check green"></i></div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        
+
+        <div id="Mes" class="popup">
+            <span class="close" onclick="cerrarPopups()">x</span>
+            <div class="box">
+                <div class="info-popups">
+                    <p>Más información en nuestro <a href="https://discord.gg/VnRyWFUmfD" target="_blank">DISCORD.</a></p>
+                </div>
+            </div>
+        </div>
+
+        <div id="Exclusivos" class="popup">
+            <span class="close" onclick="cerrarPopups()">x</span>
+            <div class="box">
+                <div class="info-popups">
+                    <p>Más información en nuestro <a href="https://discord.gg/VnRyWFUmfD" target="_blank">DISCORD.</a></p>
+                </div>
+            </div>
+        </div>
+
+        <div id="Add-ons" class="popup">
+            <span class="close" onclick="cerrarPopups()">X</span>
+            <div class="box">
+                <div class="info-popups">
+                    <p>Eres capáz de adquirir el add-on que más te guste.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="Menú-ladrón" class="popup">
+            <span class="close" onclick="cerrarPopups()">X</span>
+            <div class="box">
+                <div class="info-popups">
+                    <p>Podrás cachear cualquier jugador independientemente, sin la necesidad de tener una mafia.</p>
+                </div>
+            </div>
+        </div>
+        
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
