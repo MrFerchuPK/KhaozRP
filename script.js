@@ -3,10 +3,11 @@
 
 
 const carrusel = document.getElementById('carrusel');
-const imagenes = carrusel.querySelectorAll('img');
+const imagenes = carrusel ? carrusel.querySelectorAll('img') : [];
 let index = 0;
 
 function desplazar(direccion) {
+    if (!carrusel || imagenes.length === 0) return;
     index += direccion;
     if (index < 0) index = imagenes.length - 1;
     if (index >= imagenes.length) index = 0;
@@ -16,9 +17,11 @@ function desplazar(direccion) {
     });
 }
 
-setInterval(() => {
-    desplazar(1);
+if (carrusel) {
+    setInterval(() => {
+        desplazar(1);
     }, 6000);
+}
 
 function mostrarSeccion(id) {
     const secciones = document.querySelectorAll('.seccion');
@@ -124,3 +127,41 @@ function cerrarPopups() {
         document.addEventListener('contextmenu', function(e) { e.preventDefault(); });
     }
 })();
+
+
+
+// Tienda -> página de compra: pasa el producto y el precio de la tarjeta elegida.
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.buy a[href="buy.html"]').forEach(enlace => {
+        const contenedorBoton = enlace.closest('.buy');
+        const tarjeta = contenedorBoton ? contenedorBoton.parentElement : null;
+        if (!tarjeta) return;
+        const titulo = tarjeta.querySelector('[class$="text"] h1');
+        const subtitulo = tarjeta.querySelector('[class$="text"] h2');
+        const precio = tarjeta.querySelector('.product-price h3:last-child');
+        const producto = [titulo, subtitulo]
+            .filter(Boolean)
+            .map(el => el.textContent.trim())
+            .join(' ');
+        const params = new URLSearchParams({
+            producto: producto,
+            precio: precio ? precio.textContent.trim() : ''
+        });
+        enlace.href = 'buy.html?' + params.toString();
+    });
+
+    const tituloProducto = document.getElementById('titulo-producto');
+    const precioProducto = document.getElementById('precio-producto');
+    if (tituloProducto && precioProducto) {
+        const params = new URLSearchParams(window.location.search);
+        const producto = params.get('producto');
+        const precio = params.get('precio');
+        if (producto) {
+            tituloProducto.textContent = producto;
+            precioProducto.textContent = precio ? '$ ' + precio : '';
+        } else {
+            tituloProducto.textContent = 'Ningún producto seleccionado';
+            precioProducto.innerHTML = 'Elegí un producto en la <a href="shop.html">tienda</a>.';
+        }
+    }
+});
